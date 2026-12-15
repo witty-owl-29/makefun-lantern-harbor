@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Harbor — 24 Scenes, 288 Differences, 4 Modes</title>
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/hud.css">
+</head>
+<body>
+<main id="stage">
+  <header id="hud">
+    <div id="brand">
+      <h1>Lantern Harbor</h1>
+      <p id="sceneLabel">Scene 1 · Harbor Festival · Easy</p>
+    </div>
+    <div id="counterBox" aria-live="polite">
+      <span id="leftCount">12 LEFT</span>
+      <span id="foundCount">0 of 12 found</span>
+      <div id="progressDots"></div>
+    </div>
+    <div id="statusBox">
+      <span id="timerLabel">--:--</span>
+      <div id="timerBar"><div id="timerFill"></div></div>
+      <span id="scoreLabel">Score 0 · Streak ×0</span>
+    </div>
+    <nav id="controls">
+      <button id="modeBtn" type="button">Mode: Classic</button>
+      <button id="hintBtn" type="button">Hint ×3</button>
+      <button id="zoomBtn" type="button">Zoom Lens</button>
+      <button id="galleryBtn" type="button">Gallery 24</button>
+      <button id="pauseBtn" type="button">Pause</button>
+      <button id="nextBtn" type="button">Next Scene</button>
+    </nav>
+  </header>
+
+  <section id="panels">
+    <figure class="panelWrap">
+      <canvas id="panelLeft" width="616" height="648"></canvas>
+      <figcaption>Original</figcaption>
+    </figure>
+    <figure class="panelWrap">
+      <canvas id="panelRight" width="616" height="648"></canvas>
+      <figcaption>Spot the 12 differences</figcaption>
+    </figure>
+    <canvas id="zoomLens" width="220" height="220" hidden></canvas>
+    <div id="winOverlay" hidden>
+      <div id="winCard">
+        <h2 id="winTitle">Scene Complete!</h2>
+        <p id="winStats">12 of 12 found</p>
+        <p id="winStars">★★★</p>
+        <button id="winNextBtn" type="button">Next Scene →</button>
+      </div>
+    </div>
+    <div id="pauseOverlay" hidden><p>Paused — press P or Pause to resume</p></div>
+  </section>
+
+  <footer id="helpBar">
+    <span>Click a difference in either picture</span>
+    <span>Keys: H hint · Z zoom · N next · G gallery · 1–4 mode · R restart · Esc close</span>
+    <span id="messageLabel">Find all 12 differences!</span>
+  </footer>
+
+  <section id="gallery" hidden>
+    <header>
+      <h2>24 Scenes · 288 Differences</h2>
+      <button id="galleryCloseBtn" type="button">Close (Esc)</button>
+    </header>
+    <div id="galleryGrid"></div>
+  </section>
+</main>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

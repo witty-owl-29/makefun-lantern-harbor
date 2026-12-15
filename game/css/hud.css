@@ -1,0 +1,52 @@
+#hud {
+  display: flex; align-items: center; gap: 18px;
+  background: linear-gradient(90deg, rgba(43,32,84,.96), rgba(74,44,110,.96));
+  border: 2px solid rgba(255,217,138,.55);
+  border-radius: 18px; padding: 8px 16px;
+  box-shadow: 0 10px 24px rgba(0,0,0,.45);
+}
+#brand h1 {
+  font-size: 33px; line-height: 1; letter-spacing: .01em;
+  color: #ffd98a; text-shadow: 0 2px 0 rgba(120,60,0,.55);
+  white-space: nowrap;
+}
+#sceneLabel { font-size: 15px; font-weight: 700; color: #e6dbff; margin-top: 4px; white-space: nowrap; }
+#counterBox {
+  text-align: center; background: rgba(18,12,40,.65);
+  border: 2px solid #ffd98a; border-radius: 14px;
+  padding: 4px 18px 7px; min-width: 196px;
+}
+#leftCount { display: block; font-size: 34px; font-weight: 900; line-height: 1.05; color: #fff; }
+#foundCount { display: block; font-size: 15px; font-weight: 700; color: #7bf1a8; }
+#progressDots { display: flex; gap: 4px; justify-content: center; margin-top: 5px; }
+#progressDots i {
+  width: 11px; height: 11px; border-radius: 50%;
+  background: #4a3f7d; border: 1px solid rgba(255,255,255,.35);
+}
+#progressDots i.on { background: #2fbf71; border-color: #b7ffd2; }
+#statusBox { min-width: 168px; text-align: center; }
+#timerLabel { font-size: 27px; font-weight: 900; color: #fff; line-height: 1; }
+#timerBar {
+  height: 10px; border-radius: 999px; margin: 5px 0;
+  background: rgba(255,255,255,.18); overflow: hidden;
+}
+#timerFill { height: 100%; width: 100%; background: #2fbf71; border-radius: 999px; transition: width .25s linear; }
+#timerFill.warn { background: #ffb020; }
+#timerFill.danger { background: #ff5252; }
+#scoreLabel { font-size: 15px; font-weight: 700; color: #ffe9bd; white-space: nowrap; }
+#controls { display: flex; flex-wrap: wrap; gap: 7px; justify-content: flex-end; flex: 1; }
+#controls button, #galleryCloseBtn {
+  font-family: inherit; font-size: 15px; font-weight: 800;
+  color: #3a2408; background: linear-gradient(180deg, #ffe9bd, #ffd98a);
+  border: 2px solid #c98a2d; border-radius: 999px;
+  padding: 8px 14px; cursor: pointer; white-space: nowrap;
+}
+#controls button:hover, #galleryCloseBtn:hover { background: linear-gradient(180deg, #fff6df, #ffe3ae); }
+#controls button.active { background: linear-gradient(180deg, #7bf1a8, #2fbf71); border-color: #1e7a46; color: #08351b; }
+#controls button:disabled { opacity: .45; cursor: default; }
+#helpBar {
+  display: flex; justify-content: space-between; gap: 16px;
+  margin-top: 8px; font-size: 15px; font-weight: 700; color: #cfc2ff;
+  padding: 0 4px;
+}
+#messageLabel { color: #7bf1a8; }
